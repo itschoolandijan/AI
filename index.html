@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <title>AI WORLD — Artificial Intelligence Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="header">
+    <a href="#" class="logo"><span>AI</span> WORLD<span class="logo-dot">.</span></a>
+
+    <nav id="nav">
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#explore" data-i18n="catalog">AI katalogi</a>
+      <a href="#categories" data-i18n="categories">Kategoriyalar</a>
+      <a href="#compare" data-i18n="compare">Taqqoslash</a>
+    </nav>
+
+    <div class="header-actions">
+      <select id="language" aria-label="Language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" class="theme-btn" aria-label="Theme">☀</button>
+      <button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="live-label"><span></span> THE FUTURE IS NOW</div>
+        <h1>EXPLORE THE<br><span>AI UNIVERSE</span></h1>
+        <p data-i18n="heroText">Sun’iy intellekt olamiga xush kelibsiz. Eng kuchli AI texnologiyalari, ularning imkoniyatlari va kelajagini bir joyda kashf eting.</p>
+
+        <div class="hero-buttons">
+          <a href="#explore" class="main-btn" data-i18n="explore">AI olamini kashf etish ↗</a>
+          <a href="#categories" class="secondary-btn" data-i18n="learn">Batafsil ma’lumot</a>
+        </div>
+
+        <div class="hero-numbers">
+          <div><strong>15+</strong><span>AI TOOLS</span></div>
+          <div><strong>05</strong><span>CATEGORIES</span></div>
+          <div><strong>03</strong><span>LANGUAGES</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="ai-core">
+          <div class="core-inner">AI</div>
+        </div>
+        <div class="floating-node node-one">✦</div>
+        <div class="floating-node node-two">⌘</div>
+        <div class="floating-node node-three">◈</div>
+        <div class="floating-node node-four">✧</div>
+        <div class="visual-caption">ARTIFICIAL INTELLIGENCE</div>
+      </div>
+      <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-top">
+        <div><span class="section-label">01 / CATEGORIES</span><h2 data-i18n="categoryTitle">AI kategoriyalari</h2></div>
+        <p data-i18n="categoryText">Har xil vazifalar uchun yaratilgan sun’iy intellekt yo‘nalishlari.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="all">
+          <span>✦</span><strong data-i18n="all">Barchasi</strong><small>15+ TOOLS</small>
+        </button>
+        <button class="category-card" data-category="chat">
+          <span>◉</span><strong>Chat AI</strong><small>TEXT & CHAT</small>
+        </button>
+        <button class="category-card" data-category="image">
+          <span>▧</span><strong>Image AI</strong><small>IMAGE GENERATION</small>
+        </button>
+        <button class="category-card" data-category="video">
+          <span>▶</span><strong>Video AI</strong><small>VIDEO CREATION</small>
+        </button>
+        <button class="category-card" data-category="coding">
+          <span>⌘</span><strong>Coding AI</strong><small>PROGRAMMING</small>
+        </button>
+        <button class="category-card" data-category="audio">
+          <span>♫</span><strong>Audio AI</strong><small>VOICE & MUSIC</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="explore">
+      <div class="section-top">
+        <div><span class="section-label">02 / DISCOVER</span><h2 data-i18n="catalogTitle">AI olamini o‘rganing</h2></div>
+        <p data-i18n="catalogText">O‘zingizga kerakli sun’iy intellektni toping va uning imkoniyatlarini o‘rganing.</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Sun’iy intellektni qidirish...">
+        </div>
+        <select id="sortSelect">
+          <option value="default">Standart tartib</option>
+          <option value="az">Nomi: A — Z</option>
+          <option value="za">Nomi: Z — A</option>
+        </select>
+      </div>
+
+      <div class="ai-grid" id="aiGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>Hech qanday AI topilmadi.</p>
+    </section>
+
+    <section class="compare-section" id="compare">
+      <div class="section-top">
+        <div><span class="section-label">03 / AI COMPARISON</span><h2 data-i18n="compareTitle">AI'larni taqqoslang</h2></div>
+        <p data-i18n="compareText">Ikki sun’iy intellektni tanlang va ularning xususiyatlarini yonma-yon ko‘ring.</p>
+      </div>
+
+      <div class="compare-box">
+        <div class="compare-selects">
+          <div>
+            <label for="compareOne">Birinchi AI</label>
+            <select id="compareOne"></select>
+          </div>
+          <div class="vs">VS</div>
+          <div>
+            <label for="compareTwo">Ikkinchi AI</label>
+            <select id="compareTwo"></select>
+          </div>
+        </div>
+        <button id="compareBtn" class="main-btn compare-button">TAQQOSLASH ↗</button>
+        <div id="compareResult" class="compare-result"></div>
+      </div>
+    </section>
+
+    <section class="technology-section">
+      <div class="tech-content">
+        <span class="section-label">04 / TECHNOLOGY</span>
+        <h2 data-i18n="techTitle">Kelajak bugundan boshlanadi.</h2>
+        <p data-i18n="techText">Sun’iy intellekt ta’lim, tibbiyot, muhandislik, ijod va boshqa ko‘plab sohalarda yangi imkoniyatlar yaratmoqda.</p>
+        <a href="#explore" class="main-btn" data-i18n="discover">AI'larni o‘rganish ↗</a>
+      </div>
+      <div class="tech-art">
+        <div class="tech-ring ring-a"></div>
+        <div class="tech-ring ring-b"></div>
+        <div class="tech-symbol">∞</div>
+        <div class="tech-small">HUMAN + AI</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo"><span>AI</span> WORLD<span class="logo-dot">.</span></a>
+    <p>© 2026 AI WORLD. <span data-i18n="footer">Sun’iy intellekt olamini kashf eting.</span></p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="modal" id="aiModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">✕</button>
+      <div class="modal-top">
+        <div class="modal-icon" id="modalIcon"></div>
+        <div><span id="modalCategory"></span><h2 id="modalName"></h2></div>
+      </div>
+      <p id="modalDescription"></p>
+      <div class="modal-stats" id="modalStats"></div>
+      <h3 data-i18n="features">Asosiy xususiyatlari</h3>
+      <ul id="modalFeatures"></ul>
+      <div class="modal-bottom">
+        <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="main-btn">RASMIY SAYTGA O‘TISH ↗</a>
+      </div>
+      <p class="modal-note">Ma’lumotlar umumiy tavsif uchun. Xizmatlar, narxlar va imkoniyatlar vaqt o‘tishi bilan o‘zgarishi mumkin.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
